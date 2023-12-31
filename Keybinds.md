@@ -85,9 +85,21 @@ The leader key is the spacebar.
 |normal|K| hover documentation for a symbol|
 |normal|gi|symbol implementations|
 |normal|gr|telescope through references of symbol|
-|normal|\<C-k\>| signature help documentation|
+|normal|sh| signature help documentation|
 |normal|\<leader\>rn| lsp based symbol renaming|
 |normal|\<leader\>ca| code actions|
+
+### Completions
+
+Tab and shift-tab are used for snippet expansion and selecting which completion to use.
+|mode | Keybind      | Function  |
+|------|--------------|-----------|
+|insert|\<C-k\>| scroll cmp documentation window up|
+|insert|\<C-j\>| scroll cmp documentation window down|
+|insert|\<C-c\>| abort completion|
+|insert|\<C-n\>| force start completions (helpful for when you haven't typed anything|
+|insert|\<C-f\> or <TAB>| jump forward in snippet|
+|insert|\<C-b\> or <S-TAB>| jump backward in snippet|
 
 ### Session management
 |mode | Keybind      | Function  |
