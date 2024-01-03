@@ -20,7 +20,7 @@
 | [Neovim-Session-Manager](https://github.com/Shatur/neovim-session-manager) | Session management|
 | [Noice](https://github.com/folke/noice.nvim) | UI improvements|
 | [Nui](https://github.com/MunifTanjim/nui.nvim) | UI library|
-| [Null-ls](https://github.com/jose-elias-alvarez/null-ls.nvim) | LSP ecosystem helper|
+| [None-ls](https://github.com/nvimtools/none-ls.nvim) | LSP ecosystem helper|
 | [Mason-Null-ls](https://github.com/jay-babu/mason-null-ls.nvim) | Null-ls and Mason integrator|
 | [Nvim-Autopairs](https://github.com/windwp/nvim-autopairs) | Autopairs for parentheses etc.|
 | [Nvim-Cmp](https://github.com/hrsh7th/nvim-cmp) | Autocomplete engine|
