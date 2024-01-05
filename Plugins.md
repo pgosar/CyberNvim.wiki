@@ -8,6 +8,7 @@
 | [Dressing](https://github.com/stevearc/dressing.nvim) | UI improvements|
 | [Gitsigns](https://github.com/lewis6991/gitsigns.nvim) | Neovim git integration|
 | [Hop](https://github.com/phaazon/hop.nvim) |Fast movement by hopping around characters|
+| [Img-Clip](https://github.com/HakonHarnes/img-clip.nvim) |Direct image pasting inside Neovim|
 | [Indent-Blankline](https://github.com/lukas-reineke/indent-blankline.nvim) | Indentation guides|
 | [Lsp-Inlayhints](https://github.com/lvimuser/lsp-inlayhints.nvim) | Inlay hints support|
 | [Lsp-Zero](https://github.com/VonHeikemen/lsp-zero.nvim) | Managing LSP client|
