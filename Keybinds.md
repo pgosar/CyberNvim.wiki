@@ -126,3 +126,8 @@ Tab and shift-tab are used for snippet expansion and selecting which completion 
 |mode | Keybind      | Function  |
 |------|--------------|-----------|
 |normal|\<leader\>as|toggle autosave|
+
+### Img Paste
+|mode | Keybind      | Function  |
+|------|--------------|-----------|
+|normal|\<leader\>p|Paste Image|
