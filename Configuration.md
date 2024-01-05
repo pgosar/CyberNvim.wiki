@@ -22,7 +22,7 @@ There are a number of predefined sections in the config. With proper usage of th
 
 `M.setup_sources` is used to add extra sources to connect to Null-ls - you can find a list of sources [here](https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md). The parameter b is just short for `null_ls.builtins`.
 
-`M.null_ls_ensure_installed` is used to define null_ls sources you would like installed automatically on any machine. A full list of all sources available is [here](https://mason-registry.dev/registry/list)
+`M.ensure_installed` is used to define none_ls or dap sources you would like installed automatically on any machine. A full list of all sources available is [here](https://mason-registry.dev/registry/list)
 
 `M.formatting_servers` is used to setup auto formatting rules. You need to select the language server that will provide autoformatting capabilities. My [config](https://github.com/pgosar/CyberNvim-Configuration/blob/main/user_config.lua) has it setup for most major languages already.
 
